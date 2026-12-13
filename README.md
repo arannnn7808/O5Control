@@ -7,7 +7,7 @@ LabAPI plugin that connects your SCP: Secret Laboratory servers to [O5 Control](
 [![Downloads](https://img.shields.io/github/downloads/arannnn7808/O5Control/total?style=for-the-badge&color=FF6B2C)](https://github.com/arannnn7808/O5Control/releases)
 [![Release](https://img.shields.io/github/v/release/arannnn7808/O5Control?style=for-the-badge&color=FF6B2C)](https://github.com/arannnn7808/O5Control/releases/latest)
 [![License](https://img.shields.io/github/license/arannnn7808/O5Control?style=for-the-badge)](LICENSE)
-[![LabAPI](https://img.shields.io/badge/LabAPI-1.1.7%2B-2b2b2b?style=for-the-badge)](https://github.com/northwood-studios/LabAPI)
+[![LabAPI](https://img.shields.io/badge/LabAPI-1.2.0%2B-2b2b2b?style=for-the-badge)](https://github.com/northwood-studios/LabAPI)
 
 </div>
 

@@ -13,6 +13,6 @@
 
   <PropertyGroup>
     <SLReferences Condition="'$(SLReferences)' == ''">$(SL_REFERENCES)</SLReferences>
-    <SLReferences Condition="'$(SLReferences)' == ''">$(USERPROFILE)\Documents\SCPSLDLL</SLReferences>
+    <SLReferences Condition="'$(SLReferences)' == ''">$(USERPROFILE)\Documents\SCPSLDLL\15.0</SLReferences>
   </PropertyGroup>
 </Project>

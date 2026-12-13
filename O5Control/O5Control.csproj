@@ -4,7 +4,7 @@
     <TargetFramework>net48</TargetFramework>
     <AssemblyName>O5Control</AssemblyName>
     <RootNamespace>O5Control</RootNamespace>
-    <Version>1.2.0</Version>
+    <Version>1.3.0</Version>
     <Description>Connects SCP: Secret Laboratory servers to O5 Control.</Description>
     <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
     <GenerateDocumentationFile>false</GenerateDocumentationFile>
@@ -12,13 +12,15 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Northwood.LabAPI" Version="1.1.7" PrivateAssets="all" ExcludeAssets="runtime" />
-    <PackageReference Include="System.Text.Json" Version="9.0.4" PrivateAssets="all" ExcludeAssets="runtime" />
+    <PackageReference Include="System.Text.Json" Version="10.0.0" PrivateAssets="all" ExcludeAssets="runtime" />
   </ItemGroup>
 
   <ItemGroup>
     <Reference Include="System.Net.Http" />
-    <Reference Include="Assembly-CSharp" HintPath="$(SLReferences)\Assembly-CSharp-Publicized.dll" Private="false" />
+    <Reference Include="Northwood.SCPSL" HintPath="$(SLReferences)\Northwood.SCPSL-Publicized.dll" Private="false" />
+    <Reference Include="LabApi" HintPath="$(SLReferences)\LabApi.dll" Private="false" />
+    <Reference Include="DigitalDust" HintPath="$(SLReferences)\DigitalDust.dll" Private="false" />
+    <Reference Include="Northwood.Versioning" HintPath="$(SLReferences)\Northwood.Versioning.dll" Private="false" />
     <Reference Include="Assembly-CSharp-firstpass" HintPath="$(SLReferences)\Assembly-CSharp-firstpass.dll" Private="false" />
     <Reference Include="CommandSystem.Core" HintPath="$(SLReferences)\CommandSystem.Core.dll" Private="false" />
     <Reference Include="Mirror" HintPath="$(SLReferences)\Mirror.dll" Private="false" />

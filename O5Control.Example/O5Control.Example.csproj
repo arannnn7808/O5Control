@@ -10,15 +10,13 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Northwood.LabAPI" Version="1.1.7" PrivateAssets="all" ExcludeAssets="runtime" />
-  </ItemGroup>
-
-  <ItemGroup>
     <ProjectReference Include="..\O5Control\O5Control.csproj" Private="false" />
   </ItemGroup>
 
   <ItemGroup>
-    <Reference Include="Assembly-CSharp" HintPath="$(SLReferences)\Assembly-CSharp-Publicized.dll" Private="false" />
+    <Reference Include="Northwood.SCPSL" HintPath="$(SLReferences)\Northwood.SCPSL-Publicized.dll" Private="false" />
+    <Reference Include="LabApi" HintPath="$(SLReferences)\LabApi.dll" Private="false" />
+    <Reference Include="DigitalDust" HintPath="$(SLReferences)\DigitalDust.dll" Private="false" />
     <Reference Include="CommandSystem.Core" HintPath="$(SLReferences)\CommandSystem.Core.dll" Private="false" />
     <Reference Include="Mirror" HintPath="$(SLReferences)\Mirror.dll" Private="false" />
     <Reference Include="UnityEngine.CoreModule" HintPath="$(SLReferences)\UnityEngine.CoreModule.dll" Private="false" />
