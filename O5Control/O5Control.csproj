@@ -12,13 +12,13 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="Northwood.LabAPI" Version="2.0.0-beta.2" PrivateAssets="all" ExcludeAssets="runtime" />
     <PackageReference Include="System.Text.Json" Version="10.0.0" PrivateAssets="all" ExcludeAssets="runtime" />
   </ItemGroup>
 
   <ItemGroup>
     <Reference Include="System.Net.Http" />
     <Reference Include="Northwood.SCPSL" HintPath="$(SLReferences)\Northwood.SCPSL-Publicized.dll" Private="false" />
-    <Reference Include="LabApi" HintPath="$(SLReferences)\LabApi.dll" Private="false" />
     <Reference Include="DigitalDust" HintPath="$(SLReferences)\DigitalDust.dll" Private="false" />
     <Reference Include="Northwood.Versioning" HintPath="$(SLReferences)\Northwood.Versioning.dll" Private="false" />
     <Reference Include="Assembly-CSharp-firstpass" HintPath="$(SLReferences)\Assembly-CSharp-firstpass.dll" Private="false" />
